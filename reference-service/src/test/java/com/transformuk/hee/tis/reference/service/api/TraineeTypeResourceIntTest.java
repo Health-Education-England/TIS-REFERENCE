@@ -42,7 +42,6 @@ import org.springframework.transaction.annotation.Transactional;
  *
  * @see TraineeTypeResource
  */
-@ExtendWith(SpringExtension.class)
 @SpringBootTest(classes = Application.class)
 class TraineeTypeResourceIntTest {
 
